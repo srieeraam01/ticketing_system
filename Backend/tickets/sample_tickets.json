@@ -1,0 +1,56 @@
+[
+  {
+    "id": "TICKET-001",
+    "title": "User Authentication System",
+    "description": "Create a user authentication system with login, registration, and password reset functionality",
+    "created_at": "2023-11-15T10:30:00Z",
+    "status": "completed",
+    "priority": "high",
+    "ai_analysis": {
+      "completeness_score": 0.85,
+      "priority_level": "high",
+      "notes": "This is a critical feature for user security. Requires careful implementation of password hashing and secure token management."
+    },
+    "assignment": {
+      "assigned_to": "John Doe",
+      "assigned_at": "2023-11-15T11:45:00Z",
+      "justification": "John has extensive experience with authentication systems and is currently available for new tasks."
+    }
+  },
+  {
+    "id": "TICKET-002",
+    "title": "CSV Export Feature",
+    "description": "We need a new feature that allows users to export their data in CSV format",
+    "created_at": "2023-11-16T09:15:00Z",
+    "status": "in_progress",
+    "priority": "medium",
+    "ai_analysis": {
+      "completeness_score": 0.75,
+      "priority_level": "medium",
+      "notes": "Feature is well-defined but needs clarification on which data types should be exportable. Consider adding filtering options."
+    },
+    "assignment": {
+      "assigned_to": "Jane Smith",
+      "assigned_at": "2023-11-16T10:20:00Z",
+      "justification": "Jane has previously worked on data export features and has good knowledge of the data structures."
+    }
+  },
+  {
+    "id": "TICKET-003",
+    "title": "Dashboard Performance Optimization",
+    "description": "The dashboard is loading slowly. Need to optimize database queries and frontend rendering.",
+    "created_at": "2023-11-17T14:20:00Z",
+    "status": "pending",
+    "priority": "high",
+    "ai_analysis": {
+      "completeness_score": 0.6,
+      "priority_level": "high",
+      "notes": "Performance issues need more specific metrics. Recommend profiling the application to identify bottlenecks before implementation."
+    },
+    "assignment": {
+      "assigned_to": "Alex Johnson",
+      "assigned_at": "2023-11-17T15:30:00Z",
+      "justification": "Alex has strong experience with performance optimization and database query tuning."
+    }
+  }
+]

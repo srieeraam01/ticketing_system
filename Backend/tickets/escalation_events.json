@@ -1,0 +1,255 @@
+{
+  "escalation_events": [
+    {
+      "timestamp": "2025-10-19T19:16:26.130825",
+      "ticket_id": "test-123",
+      "event_type": "test_event",
+      "details": {
+        "message": "Testing escalation logging",
+        "test": true
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:22:09.871100",
+      "ticket_id": "TICKET-1760872915358-170",
+      "event_type": "escalation_evaluation_start",
+      "details": {
+        "agent": "Escalation Agent",
+        "kb_confidence": 0.156904221,
+        "kb_matches_count": 0
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:22:09.873631",
+      "ticket_id": "TICKET-1760872915358-170",
+      "event_type": "evaluation_start",
+      "details": {
+        "confidence_score": 0.156904221,
+        "matches_count": 0,
+        "ticket_content_preview": "hhi"
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:22:09.874401",
+      "ticket_id": "TICKET-1760872915358-170",
+      "event_type": "decision",
+      "details": {
+        "decision": "escalate",
+        "reason": "low_confidence",
+        "confidence_score": 0.156904221
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:22:09.874868",
+      "ticket_id": "TICKET-1760872915358-170",
+      "event_type": "fallback_checks",
+      "details": {
+        "is_critical": false,
+        "critical_keywords_found": [],
+        "users_affected": false,
+        "financial_impact": false,
+        "low_confidence": true,
+        "kb_confidence_value": 0.156904221
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:22:09.875359",
+      "ticket_id": "TICKET-1760872915358-170",
+      "event_type": "escalation_decision",
+      "details": {
+        "needs_escalation": true,
+        "reason": "This ticket could not be confidently answered using our knowledge base. Human attention is recommended.",
+        "is_critical": false,
+        "users_affected": false,
+        "financial_impact": false,
+        "low_confidence": true,
+        "needs_auto_escalation": true
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:27:10.405542",
+      "ticket_id": "TICKET-1760873220609-369",
+      "event_type": "escalation_evaluation_start",
+      "details": {
+        "agent": "Escalation Agent",
+        "kb_confidence": 0.60611254,
+        "kb_matches_count": 0
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:27:10.408079",
+      "ticket_id": "TICKET-1760873220609-369",
+      "event_type": "evaluation_start",
+      "details": {
+        "confidence_score": 0.60611254,
+        "matches_count": 0,
+        "ticket_content_preview": "What are the official working hours during Ramadan?"
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:27:10.409003",
+      "ticket_id": "TICKET-1760873220609-369",
+      "event_type": "decision",
+      "details": {
+        "decision": "no_escalation",
+        "reason": "no_criteria_met",
+        "confidence_score": 0.60611254,
+        "matches_count": 0
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:27:10.409873",
+      "ticket_id": "TICKET-1760873220609-369",
+      "event_type": "fallback_checks",
+      "details": {
+        "is_critical": false,
+        "critical_keywords_found": [],
+        "users_affected": false,
+        "financial_impact": false,
+        "low_confidence": false,
+        "kb_confidence_value": 0.60611254
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:28:05.993175",
+      "ticket_id": "TICKET-1760873267995-919",
+      "event_type": "escalation_evaluation_start",
+      "details": {
+        "agent": "Escalation Agent",
+        "kb_confidence": 0.471223831,
+        "kb_matches_count": 0
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:28:05.994634",
+      "ticket_id": "TICKET-1760873267995-919",
+      "event_type": "evaluation_start",
+      "details": {
+        "confidence_score": 0.471223831,
+        "matches_count": 0,
+        "ticket_content_preview": "Microsoft Teams isn\u2019t opening even after reinstalling."
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:28:05.995460",
+      "ticket_id": "TICKET-1760873267995-919",
+      "event_type": "decision",
+      "details": {
+        "decision": "no_escalation",
+        "reason": "no_criteria_met",
+        "confidence_score": 0.471223831,
+        "matches_count": 0
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:28:05.996174",
+      "ticket_id": "TICKET-1760873267995-919",
+      "event_type": "fallback_checks",
+      "details": {
+        "is_critical": false,
+        "critical_keywords_found": [],
+        "users_affected": false,
+        "financial_impact": false,
+        "low_confidence": false,
+        "kb_confidence_value": 0.471223831
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:33:07.705364",
+      "ticket_id": "TICKET-1760873521727-705",
+      "event_type": "escalation_evaluation_start",
+      "details": {
+        "agent": "Escalation Agent",
+        "kb_confidence": 0.471223831,
+        "kb_matches_count": 0
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:33:07.706997",
+      "ticket_id": "TICKET-1760873521727-705",
+      "event_type": "evaluation_start",
+      "details": {
+        "confidence_score": 0.471223831,
+        "matches_count": 0,
+        "ticket_content_preview": "Microsoft Teams isn\u2019t opening even after reinstalling."
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:33:07.707855",
+      "ticket_id": "TICKET-1760873521727-705",
+      "event_type": "decision",
+      "details": {
+        "decision": "no_escalation",
+        "reason": "no_criteria_met",
+        "confidence_score": 0.471223831,
+        "matches_count": 0
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:33:07.708593",
+      "ticket_id": "TICKET-1760873521727-705",
+      "event_type": "fallback_checks",
+      "details": {
+        "is_critical": false,
+        "critical_keywords_found": [],
+        "users_affected": false,
+        "financial_impact": false,
+        "low_confidence": false,
+        "kb_confidence_value": 0.471223831
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:34:18.056414",
+      "ticket_id": "TICKET-1760873646829-388",
+      "event_type": "escalation_evaluation_start",
+      "details": {
+        "agent": "Escalation Agent",
+        "kb_confidence": 0.640076697,
+        "kb_matches_count": 0
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:34:18.058388",
+      "ticket_id": "TICKET-1760873646829-388",
+      "event_type": "evaluation_start",
+      "details": {
+        "confidence_score": 0.640076697,
+        "matches_count": 0,
+        "ticket_content_preview": "The printer in the HR department is offline \u2014 can you reconnect it?"
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:34:18.059642",
+      "ticket_id": "TICKET-1760873646829-388",
+      "event_type": "decision",
+      "details": {
+        "decision": "no_escalation",
+        "reason": "no_criteria_met",
+        "confidence_score": 0.640076697,
+        "matches_count": 0
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:34:18.060590",
+      "ticket_id": "TICKET-1760873646829-388",
+      "event_type": "fallback_checks",
+      "details": {
+        "is_critical": false,
+        "critical_keywords_found": [],
+        "users_affected": false,
+        "financial_impact": false,
+        "low_confidence": false,
+        "kb_confidence_value": 0.640076697
+      }
+    },
+    {
+      "timestamp": "2025-10-19T19:34:53.306416",
+      "ticket_id": "TICKET-1760873646829-388",
+      "event_type": "user_initiated_escalation",
+      "details": {
+        "priority": "medium",
+        "department": "Technical Support"
+      }
+    }
+  ]
+}

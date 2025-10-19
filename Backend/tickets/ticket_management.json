@@ -1,0 +1,118 @@
+{
+  "tickets": [
+    {
+      "id": "TICKET-001",
+      "title": "Account Access Issue",
+      "description": "I'm unable to log into my account after the recent password reset",
+      "query": "I've been trying to access my account for the past two days but keep getting an 'invalid credentials' error even though I'm sure my password is correct. I already tried the password reset option but I'm not receiving the reset email.",
+      "created_at": "2023-11-15T10:30:00Z",
+      "timestamp": "2023-11-15T10:30:00Z",
+      "status": "resolved",
+      "category": "Technical",
+      "department": "IT Support",
+      "progress": "Issue resolved",
+      "aiClassification": "Account access issue - Technical department",
+      "aiResponse": "We've identified the issue with your account. The email address had a typo in our system which prevented password reset emails from being delivered. We've corrected this and reset your password. You should receive an email with temporary login credentials within the next 10 minutes. Please let us know if you need further assistance.",
+      "response": "Account access restored with temporary credentials sent to email"
+    },
+    {
+      "id": "TICKET-002",
+      "title": "Salary Discrepancy",
+      "description": "My recent paycheck doesn't reflect the raise I was promised",
+      "query": "I was told during my performance review last month that I would receive a 5% raise effective immediately, but my latest paycheck shows the same amount as before. Can someone from HR please look into this?",
+      "created_at": "2023-11-16T09:15:00Z",
+      "timestamp": "2023-11-16T09:15:00Z",
+      "status": "escalated",
+      "category": "HR",
+      "department": "HR Department",
+      "progress": "Escalated to senior HR manager",
+      "aiClassification": "Compensation issue - HR department",
+      "aiResponse": "Thank you for bringing this to our attention. I've reviewed your case and confirmed that a 5% raise was approved during your last performance review. There appears to be a delay in processing this change in our payroll system. I've escalated this to our senior HR manager who will ensure the adjustment is made and that you receive the back pay from the effective date of your raise. You should see this reflected in your next paycheck. Please let us know if you have any other questions.",
+      "response": "Issue identified and escalated to payroll department"
+    },
+    {
+      "id": "TICKET-003",
+      "title": "Software Installation Request",
+      "description": "Need Adobe Creative Suite installed on my workstation",
+      "query": "I need Adobe Creative Suite installed on my workstation for the new marketing project I've been assigned to. My manager has already approved this request. Can someone from IT help with this installation?",
+      "created_at": "2023-11-17T14:20:00Z",
+      "timestamp": "2023-11-17T14:20:00Z",
+      "status": "pending",
+      "category": "Technical",
+      "department": "Technical Support",
+      "progress": "In queue",
+      "aiClassification": "Software installation request - Technical department",
+      "aiResponse": "I've received your request for Adobe Creative Suite installation. I've verified that your manager has approved this request and have created a software installation ticket in our system. One of our IT technicians will contact you within the next 24 hours to schedule the installation. Please ensure you're available at your workstation during the scheduled time as the installation may require system restarts. Let us know if you have any questions or if this is urgent.",
+      "response": "Installation request logged and scheduled for next business day"
+    },
+    {
+      "id": "TICKET-004",
+      "title": "Remote Work Policy Question",
+      "description": "Seeking clarification on the updated remote work policy",
+      "query": "I'm confused about the recent changes to our remote work policy. The email mentioned a hybrid model, but didn't specify how many days we're expected to be in the office. Could someone clarify this please?",
+      "created_at": "2023-11-18T11:45:00Z",
+      "timestamp": "2023-11-18T11:45:00Z",
+      "status": "resolved",
+      "category": "HR",
+      "department": "HR Department",
+      "progress": "Issue resolved",
+      "aiClassification": "Policy clarification - HR department",
+      "aiResponse": "Thank you for your question about our updated remote work policy. The new hybrid model requires all employees to be in the office a minimum of 2 days per week, with your specific team's schedule to be determined by your department manager. This policy is designed to balance in-person collaboration with the flexibility of remote work. Your department manager will communicate the specific in-office days for your team by the end of this week. If you have any further questions after speaking with your manager, please don't hesitate to reach out to HR again.",
+      "response": "Policy details provided with follow-up from department manager"
+    },
+    {
+      "id": "TICKET-005",
+      "title": "VPN Connection Issues",
+      "description": "Unable to connect to company VPN from home",
+      "query": "I've been trying to connect to the company VPN from my home network but keep getting a 'connection failed' error. I've already tried restarting my computer and router, but the issue persists. This is preventing me from accessing important files for tomorrow's presentation.",
+      "created_at": "2023-11-19T16:30:00Z",
+      "timestamp": "2023-11-19T16:30:00Z",
+      "status": "in_progress",
+      "category": "Technical",
+      "department": "IT Support",
+      "progress": "Troubleshooting in progress",
+      "aiClassification": "Network connectivity issue - Technical department",
+      "aiResponse": "I understand you're having trouble connecting to the VPN and this is time-sensitive. Based on your description, this could be related to recent security certificate updates. Please try these steps: 1) Uninstall the current VPN client, 2) Download the latest version from our company portal, 3) Install and restart your computer. If this doesn't resolve the issue, please call our IT emergency support line at 555-123-4567 for immediate assistance. Given your urgent presentation needs, I've also flagged this as high priority in our system.",
+      "response": "Troubleshooting steps provided with emergency contact option"
+    }
+  ],
+  "metadata": {
+    "last_updated": "2023-11-20T09:00:00Z",
+    "total_tickets": 5,
+    "status_counts": {
+      "pending": 1,
+      "in_progress": 1,
+      "escalated": 1,
+      "resolved": 2
+    },
+    "department_counts": {
+      "IT Support": 2,
+      "Technical Support": 1,
+      "HR Department": 2
+    }
+  },
+  "operations": {
+    "create": {
+      "endpoint": "/api/tickets",
+      "method": "POST",
+      "required_fields": ["title", "description", "query", "category"],
+      "auto_generated": ["id", "created_at", "timestamp", "status", "progress"]
+    },
+    "read": {
+      "all_tickets": {
+        "endpoint": "/api/tickets",
+        "method": "GET"
+      },
+      "single_ticket": {
+        "endpoint": "/api/tickets/{id}",
+        "method": "GET"
+      },
+      "filter_options": ["status", "department", "category"]
+    },
+    "update": {
+      "endpoint": "/api/tickets/{id}",
+      "method": "PUT",
+      "updatable_fields": ["status", "department", "progress", "aiResponse", "response"]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+crewai 
+fastapi 
+uvicorn 
+openai 
+langchain 
+langchain-openai 
+pinecone-client 
+python-dotenv 
+pydantic 
+chromadb 
+google-auth 
+google-auth-oauthlib 
+google-auth-httplib2 
+google-api-python-client

@@ -1,0 +1,385 @@
+{
+  "metadata": {
+    "last_updated": "2023-10-19T19:34:53.276079",
+    "total_tickets": 6,
+    "status_counts": {
+      "pending": 0,
+      "in_progress": 1,
+      "escalated": 4,
+      "resolved": 1
+    }
+  },
+  "tickets": [
+    {
+      "id": "TICKET-1760871395227-148",
+      "title": "VPN",
+      "description": "VPN disconnects automatically every few minutes.",
+      "category": "Technical",
+      "department": "Technical Support",
+      "status": "escalated",
+      "createdAt": "2023-10-19T18:56:53.584452",
+      "updatedAt": "2025-10-19T18:58:00.800030",
+      "aiClassification": "This ticket has been classified as Technical and assigned to Technical Support.",
+      "aiResponse": "Hello,\n\nThank you for contacting us regarding the issue of your VPN disconnecting automatically. I understand how disruptive this can be, and I'm here to help you troubleshoot the problem.\n\n**Troubleshooting Steps:**\n\n1. **Gather Information**: \n   - Please provide the following details:\n     - VPN client version \n     - Operating system \n     - Type of network connection (office, home, mobile)\n     - Any error messages that appear during disconnection\n\n2. **Check Network Stability**:\n   - Run a speed test and a ping test to evaluate your network latency.\n\n3. **Evaluate Competing Software**:\n   - Ensure there are no other VPNs running or firewall settings that might cause conflicts with your connection.\n\n4. **Update Your VPN Client**:\n   - If you haven\u2019t done so, please update your VPN client software to the latest version.\n\n5. **Adjust Power Settings**:\n   - Disable any power-saving network options that may affect your connection stability.\n\n6. **Check Keep-Alive Settings**:\n   - Ensure that your VPN client\u2019s keep-alive settings are configured to maintain the connection.\n\n7. **Switch Connection Types**:\n   - If you are using a cellular connection, consider switching to a Wi-Fi network for potentially better stability.\n\n8. **Capture Logs**:\n   - Please collect any relevant logs from the VPN client, as this information may be essential for further investigation if the issue persists.\n\nIf you continue to experience disconnections after trying these steps, please feel free to reach out again for further assistance.\n\nBest regards,\nTechnical Support Team",
+      "progress": "Escalated to senior agent",
+      "processing_time_ms": 18331,
+      "needs_escalation": false,
+      "meeting_recommendation": "",
+      "agent_interactions": [
+        {
+          "timestamp": "2025-10-19T18:56:53.587018",
+          "agent": "Classifier Agent",
+          "action": "classify",
+          "details": {
+            "category": "Technical",
+            "department": "Technical Support"
+          }
+        },
+        {
+          "timestamp": "2025-10-19T18:56:53.587630",
+          "agent": "Technical Support Agent",
+          "action": "process",
+          "details": {
+            "response": "Hello,\n\nThank you for contacting us regarding the issue of your VPN disconnecting automatically. I understand how disruptive this can be, and I'm here to help you troubleshoot the problem.\n\n**Troubleshooting Steps:**\n\n1. **Gather Information**: \n   - Please provide the following details:\n     - VPN client version \n     - Operating system \n     - Type of network connection (office, home, mobile)\n     - Any error messages that appear during disconnection\n\n2. **Check Network Stability**:\n   - Run a speed test and a ping test to evaluate your network latency.\n\n3. **Evaluate Competing Software**:\n   - Ensure there are no other VPNs running or firewall settings that might cause conflicts with your connection.\n\n4. **Update Your VPN Client**:\n   - If you haven\u2019t done so, please update your VPN client software to the latest version.\n\n5. **Adjust Power Settings**:\n   - Disable any power-saving network options that may affect your connection stability.\n\n6. **Check Keep-Alive Settings**:\n   - Ensure that your VPN client\u2019s keep-alive settings are configured to maintain the connection.\n\n7. **Switch Connection Types**:\n   - If you are using a cellular connection, consider switching to a Wi-Fi network for potentially better stability.\n\n8. **Capture Logs**:\n   - Please collect any relevant logs from the VPN client, as this information may be essential for further investigation if the issue persists.\n\nIf you continue to experience disconnections after trying these steps, please feel free to reach out again for further assistance.\n\nBest regards,\nTechnical Support Team",
+            "status": "in_progress",
+            "progress": "Initial troubleshooting steps provided, awaiting user information."
+          }
+        },
+        {
+          "timestamp": "2025-10-19T18:56:53.588261",
+          "agent": "Drafting Agent",
+          "action": "format",
+          "details": {
+            "formatted_response": "Hello,\n\nThank you for contacting us regarding the issue of your VPN disconnecting automatically. I understand how disruptive this can be, and I'm here to help you troubleshoot the problem.\n\n**Troubleshooting Steps:**\n\n1. **Gather Information**: \n   - Please provide the following details:\n     - VPN client version \n     - Operating system \n     - Type of network connection (office, home, mobile)\n     - Any error messages that appear during disconnection\n\n2. **Check Network Stability**:\n   - Run a speed test and a ping test to evaluate your network latency.\n\n3. **Evaluate Competing Software**:\n   - Ensure there are no other VPNs running or firewall settings that might cause conflicts with your connection.\n\n4. **Update Your VPN Client**:\n   - If you haven\u2019t done so, please update your VPN client software to the latest version.\n\n5. **Adjust Power Settings**:\n   - Disable any power-saving network options that may affect your connection stability.\n\n6. **Check Keep-Alive Settings**:\n   - Ensure that your VPN client\u2019s keep-alive settings are configured to maintain the connection.\n\n7. **Switch Connection Types**:\n   - If you are using a cellular connection, consider switching to a Wi-Fi network for potentially better stability.\n\n8. **Capture Logs**:\n   - Please collect any relevant logs from the VPN client, as this information may be essential for further investigation if the issue persists.\n\nIf you continue to experience disconnections after trying these steps, please feel free to reach out again for further assistance.\n\nBest regards,\nTechnical Support Team"
+          }
+        },
+        {
+          "timestamp": "2025-10-19T18:56:53.589015",
+          "agent": "Escalation Agent",
+          "action": "no_escalation",
+          "details": {
+            "status": "in_progress",
+            "escalation_message": "If you need any further assistance, please use the 'Escalate' button to connect with our support team.",
+            "is_sensitive": false
+          }
+        },
+        {
+          "timestamp": "2025-10-19T18:58:00.800007",
+          "agent": "Escalation Agent",
+          "action": "escalate",
+          "details": {
+            "reason": "User requested escalation",
+            "priority": "medium",
+            "triggered_by": "user"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TICKET-1760871832762-902",
+      "title": "Suspecious Keywords",
+      "description": "A keyword like \u201curgent\u201d, \u201csecurity breach\u201d, or \u201csystem down\u201d is detected.",
+      "category": "Technical",
+      "department": "Technical Support",
+      "status": "escalated",
+      "createdAt": "2023-10-19T19:04:05.200437",
+      "updatedAt": "2025-10-19T19:11:21.743577",
+      "aiClassification": "This ticket has been classified as Technical and assigned to Technical Support.",
+      "aiResponse": "Hello,\n\nThank you for bringing the issue with the internal portal to our attention. It appears that you are encountering a **500 Internal Server Error**. To assist you effectively, please provide the following information:\n\n**Required Information:**\n\n1. **URL**: The specific URL you are trying to access.\n2. **Steps to Reproduce**: The steps you took before encountering the error.\n3. **User Role**: Your role on the portal (e.g., admin, user, etc.).\n4. **Impact on Others**: Whether other users are also experiencing this issue.\n5. **Request ID**: If available, please include the request ID associated with the error.\n6. **Timestamp**: The date and time when the error occurred.\n\n**Temporary Fixes:**\n\n- Try **clearing your browser's cache**.\n- Access the portal in an **incognito window**.\n\nIf the issue persists and can be consistently reproduced, I will escalate this matter to the Web/Application team, along with the relevant logs and reproduction steps for further investigation. Please note that this issue will be prioritized as **high** if it impacts production.\n\nThank you for your cooperation, and I look forward to your response.\n\nBest regards,\n\nTechnical Support Team\n\nIf you need further assistance, you can use the 'Escalate' button to connect with our support team.",
+      "progress": "Escalated to senior agent",
+      "processing_time_ms": 12419,
+      "needs_escalation": true,
+      "meeting_recommendation": "Schedule an immediate meeting with the senior technical team and management to address this issue.",
+      "agent_interactions": [
+        {
+          "timestamp": "2025-10-19T19:04:05.202410",
+          "agent": "Classifier Agent",
+          "action": "classify",
+          "details": {
+            "category": "Technical",
+            "department": "Technical Support"
+          }
+        },
+        {
+          "timestamp": "2025-10-19T19:04:05.203132",
+          "agent": "Technical Support Agent",
+          "action": "process",
+          "details": {
+            "response": "Hello,\n\nThank you for bringing the issue with the internal portal to our attention. It appears that you are encountering a **500 Internal Server Error**. To assist you effectively, please provide the following information:\n\n**Required Information:**\n\n1. **URL**: The specific URL you are trying to access.\n2. **Steps to Reproduce**: The steps you took before encountering the error.\n3. **User Role**: Your role on the portal (e.g., admin, user, etc.).\n4. **Impact on Others**: Whether other users are also experiencing this issue.\n5. **Request ID**: If available, please include the request ID associated with the error.\n6. **Timestamp**: The date and time when the error occurred.\n\n**Temporary Fixes:**\n\n- Try **clearing your browser's cache**.\n- Access the portal in an **incognito window**.\n\nIf the issue persists and can be consistently reproduced, I will escalate this matter to the Web/Application team, along with the relevant logs and reproduction steps for further investigation. Please note that this issue will be prioritized as **high** if it impacts production.\n\nThank you for your cooperation, and I look forward to your response.\n\nBest regards,\n\nTechnical Support Team\n\nIf you need further assistance, you can use the 'Escalate' button to connect with our support team.",
+            "status": "in_progress",
+            "progress": "This ticket contains critical keywords indicating urgency. Human attention is recommended."
+          }
+        },
+        {
+          "timestamp": "2025-10-19T19:04:05.203885",
+          "agent": "Drafting Agent",
+          "action": "format",
+          "details": {
+            "formatted_response": "Hello,\n\nThank you for bringing the issue with the internal portal to our attention. It appears that you are encountering a **500 Internal Server Error**. To assist you effectively, please provide the following information:\n\n**Required Information:**\n\n1. **URL**: The specific URL you are trying to access.\n2. **Steps to Reproduce**: The steps you took before encountering the error.\n3. **User Role**: Your role on the portal (e.g., admin, user, etc.).\n4. **Impact on Others**: Whether other users are also experiencing this issue.\n5. **Request ID**: If available, please include the request ID associated with the error.\n6. **Timestamp**: The date and time when the error occurred.\n\n**Temporary Fixes:**\n\n- Try **clearing your browser's cache**.\n- Access the portal in an **incognito window**.\n\nIf the issue persists and can be consistently reproduced, I will escalate this matter to the Web/Application team, along with the relevant logs and reproduction steps for further investigation. Please note that this issue will be prioritized as **high** if it impacts production.\n\nThank you for your cooperation, and I look forward to your response.\n\nBest regards,\n\nTechnical Support Team\n\nIf you need further assistance, you can use the 'Escalate' button to connect with our support team."
+          }
+        },
+        {
+          "timestamp": "2025-10-19T19:04:05.204589",
+          "agent": "Escalation Agent",
+          "action": "escalate",
+          "details": {
+            "reason": "This ticket contains critical keywords indicating urgency. Human attention is recommended.",
+            "meeting_recommendation": "Schedule an immediate meeting with the senior technical team and management to address this issue.",
+            "escalation_message": "If you continue to experience issues, please use the 'Escalate' button to connect with our support team.",
+            "is_sensitive": false
+          }
+        },
+        {
+          "timestamp": "2025-10-19T19:11:21.743560",
+          "agent": "Escalation Agent",
+          "action": "escalate",
+          "details": {
+            "reason": "User requested escalation",
+            "priority": "medium",
+            "triggered_by": "user"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TICKET-1760873220609-369",
+      "title": "Working hours",
+      "description": "What are the official working hours during Ramadan?",
+      "category": "HR & Policy",
+      "department": "HR",
+      "status": "resolved",
+      "createdAt": "2023-10-19T19:27:11.542294",
+      "updatedAt": "2025-10-19T19:27:11.548197",
+      "aiClassification": "This ticket has been classified as HR & Policy and assigned to HR.",
+      "aiResponse": "Hello,\n\nThank you for your inquiry regarding the adjusted working hours during Ramadan. We understand that this period may bring about some changes in the workplace, and we are here to support you.\n\n**Important Information Regarding Working Hours:**\n\n1. **Adjusted Working Hours**: During Ramadan, official working hours may be modified to accommodate the observance. \n\n2. **HR Circulars**: Employees are encouraged to refer to the latest HR circulars for specific information on the adjusted hours and any expectations during this period. \n\n3. **Support from Managers**: Please note that managers are expected to provide reasonable adjustments to support their teams during this time. \n\nIf you have any further questions or need additional assistance, please do not hesitate to reach out to your HR representative.\n\nBest regards,\nHR Department",
+      "progress": "Policy information provided",
+      "processing_time_ms": 10920,
+      "needs_escalation": false,
+      "meeting_recommendation": "",
+      "agent_interactions": [
+        {
+          "timestamp": "2025-10-19T19:27:11.545240",
+          "agent": "Classifier Agent",
+          "action": "classify",
+          "details": {
+            "category": "HR & Policy",
+            "department": "HR"
+          }
+        },
+        {
+          "timestamp": "2025-10-19T19:27:11.546095",
+          "agent": "HR Support Agent",
+          "action": "process",
+          "details": {
+            "response": "Hello,\n\nThank you for your inquiry regarding the adjusted working hours during Ramadan. We understand that this period may bring about some changes in the workplace, and we are here to support you.\n\n**Important Information Regarding Working Hours:**\n\n1. **Adjusted Working Hours**: During Ramadan, official working hours may be modified to accommodate the observance. \n\n2. **HR Circulars**: Employees are encouraged to refer to the latest HR circulars for specific information on the adjusted hours and any expectations during this period. \n\n3. **Support from Managers**: Please note that managers are expected to provide reasonable adjustments to support their teams during this time. \n\nIf you have any further questions or need additional assistance, please do not hesitate to reach out to your HR representative.\n\nBest regards,\nHR Department",
+            "status": "resolved",
+            "progress": "Policy information provided"
+          }
+        },
+        {
+          "timestamp": "2025-10-19T19:27:11.547003",
+          "agent": "Drafting Agent",
+          "action": "format",
+          "details": {
+            "formatted_response": "Hello,\n\nThank you for your inquiry regarding the adjusted working hours during Ramadan. We understand that this period may bring about some changes in the workplace, and we are here to support you.\n\n**Important Information Regarding Working Hours:**\n\n1. **Adjusted Working Hours**: During Ramadan, official working hours may be modified to accommodate the observance. \n\n2. **HR Circulars**: Employees are encouraged to refer to the latest HR circulars for specific information on the adjusted hours and any expectations during this period. \n\n3. **Support from Managers**: Please note that managers are expected to provide reasonable adjustments to support their teams during this time. \n\nIf you have any further questions or need additional assistance, please do not hesitate to reach out to your HR representative.\n\nBest regards,\nHR Department"
+          }
+        },
+        {
+          "timestamp": "2025-10-19T19:27:11.548189",
+          "agent": "Escalation Agent",
+          "action": "no_escalation",
+          "details": {
+            "status": "resolved",
+            "escalation_message": "If you need any further assistance, please use the 'Escalate' button to connect with our support team.",
+            "is_sensitive": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "TICKET-1760873267995-919",
+      "title": "MS Teams",
+      "description": "Microsoft Teams isn\u2019t opening even after reinstalling.",
+      "category": "Technical issues",
+      "department": "Technical Support",
+      "status": "escalated",
+      "createdAt": "2023-10-19T19:28:07.075226",
+      "updatedAt": "2025-10-19T19:28:24.256276",
+      "aiClassification": "This ticket has been classified as Technical issues and assigned to Technical Support.",
+      "aiResponse": "Hello,\n\nThank you for reaching out regarding the issue you're experiencing with Microsoft Teams not opening, even after reinstalling the application. I understand how important it is for you to resolve this issue promptly.\n\n**Troubleshooting Steps:**\n\n1. **Check Your Operating System (OS)**: Ensure that your OS version meets the requirements for Microsoft Teams.\n\n2. **Company Policy & Proxy Settings**: Verify if there are any company policies or proxy settings that might be blocking Microsoft Teams from launching.\n\n3. **Access Teams Logs**: Navigate to the Teams logs located at `~%appdata%/Microsoft/Teams` to identify any specific errors.\n\n4. **Network Access**: Confirm that your network has access to Microsoft services by checking your internet connection and firewall settings.\n\n5. **Clear Teams Cache**: Try clearing the Teams cache by deleting the following folders:\n   - `%appdata%\\Microsoft\\Teams\\Cache`\n   - `%appdata%\\Microsoft\\Teams\\Blob_storage`\n   - `%appdata%\\Microsoft\\Teams\\databases`\n   - `%appdata%\\Microsoft\\Teams\\local storage`\n   - `%appdata%\\Microsoft\\Teams\\tmp`\n\n6. **Launch in Safe Mode**: If Teams still does not open, try launching it in safe mode to see if it functions properly.\n\n7. **Reinstallation**: After clearing the cache, if the problem persists, consider reinstalling Microsoft Teams again, ensuring that all previous files are removed during the uninstallation process.\n\n8. **Firewall/Proxy**: Check your enterprise firewall and proxy settings to ensure they are not blocking the necessary domains for Teams.\n\nIf you encounter **authentication failures** or **blocked endpoints** in the logs, please gather those logs for escalation. \n\nOnce you have gone through these steps, please let me know the results so we can proceed accordingly.\n\nBest regards,\nTechnical Support Team",
+      "progress": "Escalated to senior agent",
+      "processing_time_ms": 19073,
+      "needs_escalation": false,
+      "meeting_recommendation": "",
+      "agent_interactions": [
+        {
+          "timestamp": "2025-10-19T19:28:07.076254",
+          "agent": "Classifier Agent",
+          "action": "classify",
+          "details": {
+            "category": "Technical issues",
+            "department": "Technical Support"
+          }
+        },
+        {
+          "timestamp": "2025-10-19T19:28:07.076699",
+          "agent": "Technical Support Agent",
+          "action": "process",
+          "details": {
+            "response": "Hello,\n\nThank you for reaching out regarding the issue you're experiencing with Microsoft Teams not opening, even after reinstalling the application. I understand how important it is for you to resolve this issue promptly.\n\n**Troubleshooting Steps:**\n\n1. **Check Your Operating System (OS)**: Ensure that your OS version meets the requirements for Microsoft Teams.\n\n2. **Company Policy & Proxy Settings**: Verify if there are any company policies or proxy settings that might be blocking Microsoft Teams from launching.\n\n3. **Access Teams Logs**: Navigate to the Teams logs located at `~%appdata%/Microsoft/Teams` to identify any specific errors.\n\n4. **Network Access**: Confirm that your network has access to Microsoft services by checking your internet connection and firewall settings.\n\n5. **Clear Teams Cache**: Try clearing the Teams cache by deleting the following folders:\n   - `%appdata%\\Microsoft\\Teams\\Cache`\n   - `%appdata%\\Microsoft\\Teams\\Blob_storage`\n   - `%appdata%\\Microsoft\\Teams\\databases`\n   - `%appdata%\\Microsoft\\Teams\\local storage`\n   - `%appdata%\\Microsoft\\Teams\\tmp`\n\n6. **Launch in Safe Mode**: If Teams still does not open, try launching it in safe mode to see if it functions properly.\n\n7. **Reinstallation**: After clearing the cache, if the problem persists, consider reinstalling Microsoft Teams again, ensuring that all previous files are removed during the uninstallation process.\n\n8. **Firewall/Proxy**: Check your enterprise firewall and proxy settings to ensure they are not blocking the necessary domains for Teams.\n\nIf you encounter **authentication failures** or **blocked endpoints** in the logs, please gather those logs for escalation. \n\nOnce you have gone through these steps, please let me know the results so we can proceed accordingly.\n\nBest regards,\nTechnical Support Team",
+            "status": "in_progress",
+            "progress": "Provided detailed troubleshooting steps and checks based on knowledge base information."
+          }
+        },
+        {
+          "timestamp": "2025-10-19T19:28:07.077183",
+          "agent": "Drafting Agent",
+          "action": "format",
+          "details": {
+            "formatted_response": "Hello,\n\nThank you for reaching out regarding the issue you're experiencing with Microsoft Teams not opening, even after reinstalling the application. I understand how important it is for you to resolve this issue promptly.\n\n**Troubleshooting Steps:**\n\n1. **Check Your Operating System (OS)**: Ensure that your OS version meets the requirements for Microsoft Teams.\n\n2. **Company Policy & Proxy Settings**: Verify if there are any company policies or proxy settings that might be blocking Microsoft Teams from launching.\n\n3. **Access Teams Logs**: Navigate to the Teams logs located at `~%appdata%/Microsoft/Teams` to identify any specific errors.\n\n4. **Network Access**: Confirm that your network has access to Microsoft services by checking your internet connection and firewall settings.\n\n5. **Clear Teams Cache**: Try clearing the Teams cache by deleting the following folders:\n   - `%appdata%\\Microsoft\\Teams\\Cache`\n   - `%appdata%\\Microsoft\\Teams\\Blob_storage`\n   - `%appdata%\\Microsoft\\Teams\\databases`\n   - `%appdata%\\Microsoft\\Teams\\local storage`\n   - `%appdata%\\Microsoft\\Teams\\tmp`\n\n6. **Launch in Safe Mode**: If Teams still does not open, try launching it in safe mode to see if it functions properly.\n\n7. **Reinstallation**: After clearing the cache, if the problem persists, consider reinstalling Microsoft Teams again, ensuring that all previous files are removed during the uninstallation process.\n\n8. **Firewall/Proxy**: Check your enterprise firewall and proxy settings to ensure they are not blocking the necessary domains for Teams.\n\nIf you encounter **authentication failures** or **blocked endpoints** in the logs, please gather those logs for escalation. \n\nOnce you have gone through these steps, please let me know the results so we can proceed accordingly.\n\nBest regards,\nTechnical Support Team"
+          }
+        },
+        {
+          "timestamp": "2025-10-19T19:28:07.077725",
+          "agent": "Escalation Agent",
+          "action": "no_escalation",
+          "details": {
+            "status": "in_progress",
+            "escalation_message": "If you need any further assistance, please use the 'Escalate' button to connect with our support team.",
+            "is_sensitive": false
+          }
+        },
+        {
+          "timestamp": "2025-10-19T19:28:24.256263",
+          "agent": "Escalation Agent",
+          "action": "escalate",
+          "details": {
+            "reason": "User requested escalation",
+            "priority": "medium",
+            "triggered_by": "user"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TICKET-1760873521727-705",
+      "title": "MS Teams",
+      "description": "Microsoft Teams isn\u2019t opening even after reinstalling.",
+      "category": "Technical issues",
+      "department": "Technical Support",
+      "status": "in_progress",
+      "createdAt": "2023-10-19T19:33:08.865044",
+      "updatedAt": "2025-10-19T19:33:08.868093",
+      "aiClassification": "This ticket has been classified as Technical issues and assigned to Technical Support.",
+      "aiResponse": "Hello,\n\nThank you for reaching out regarding the issue with Microsoft Teams not starting even after a reinstall. I understand how important it is for you to have this application functioning properly.\n\n**Troubleshooting Steps:**\n\n1. **Check your Operating System Version:** Ensure that your operating system is compatible with Microsoft Teams.\n\n2. **Review Company Policies:** Confirm that there are no company policies in place that might be blocking Teams from launching.\n\n3. **Proxy Settings:** Check your proxy settings to ensure they are configured correctly.\n\n4. **Examine Teams Logs:** Navigate to the Teams logs located at `~%appdata%/Microsoft/Teams` for any error messages that could provide insight.\n\n5. **Network Access:** Verify that you have network access to Microsoft services.\n\n6. **Clear Teams Cache:** Try clearing the Teams cache by deleting the cache folders, then reinstalling the app.\n\n7. **System Requirements:** Make sure your system meets the requirements to run Microsoft Teams.\n\n8. **Check Firewall/Proxy:** Ensure that your enterprise firewall or proxy is not blocking the necessary domains for Microsoft Teams.\n\nIf the issue persists after trying these steps, please check the logs for any authentication failures or blocked endpoints. Including the log bundle will be helpful for further investigation.\n\nBest regards,\nTechnical Support Team",
+      "progress": "Initial troubleshooting steps provided for issue resolution",
+      "processing_time_ms": 13884,
+      "needs_escalation": false,
+      "meeting_recommendation": "",
+      "agent_interactions": [
+        {
+          "timestamp": "2025-10-19T19:33:08.866325",
+          "agent": "Classifier Agent",
+          "action": "classify",
+          "details": {
+            "category": "Technical issues",
+            "department": "Technical Support"
+          }
+        },
+        {
+          "timestamp": "2025-10-19T19:33:08.866928",
+          "agent": "Technical Support Agent",
+          "action": "process",
+          "details": {
+            "response": "Hello,\n\nThank you for reaching out regarding the issue with Microsoft Teams not starting even after a reinstall. I understand how important it is for you to have this application functioning properly.\n\n**Troubleshooting Steps:**\n\n1. **Check your Operating System Version:** Ensure that your operating system is compatible with Microsoft Teams.\n\n2. **Review Company Policies:** Confirm that there are no company policies in place that might be blocking Teams from launching.\n\n3. **Proxy Settings:** Check your proxy settings to ensure they are configured correctly.\n\n4. **Examine Teams Logs:** Navigate to the Teams logs located at `~%appdata%/Microsoft/Teams` for any error messages that could provide insight.\n\n5. **Network Access:** Verify that you have network access to Microsoft services.\n\n6. **Clear Teams Cache:** Try clearing the Teams cache by deleting the cache folders, then reinstalling the app.\n\n7. **System Requirements:** Make sure your system meets the requirements to run Microsoft Teams.\n\n8. **Check Firewall/Proxy:** Ensure that your enterprise firewall or proxy is not blocking the necessary domains for Microsoft Teams.\n\nIf the issue persists after trying these steps, please check the logs for any authentication failures or blocked endpoints. Including the log bundle will be helpful for further investigation.\n\nBest regards,\nTechnical Support Team",
+            "status": "in_progress",
+            "progress": "Initial troubleshooting steps provided for issue resolution"
+          }
+        },
+        {
+          "timestamp": "2025-10-19T19:33:08.867548",
+          "agent": "Drafting Agent",
+          "action": "format",
+          "details": {
+            "formatted_response": "Hello,\n\nThank you for reaching out regarding the issue with Microsoft Teams not starting even after a reinstall. I understand how important it is for you to have this application functioning properly.\n\n**Troubleshooting Steps:**\n\n1. **Check your Operating System Version:** Ensure that your operating system is compatible with Microsoft Teams.\n\n2. **Review Company Policies:** Confirm that there are no company policies in place that might be blocking Teams from launching.\n\n3. **Proxy Settings:** Check your proxy settings to ensure they are configured correctly.\n\n4. **Examine Teams Logs:** Navigate to the Teams logs located at `~%appdata%/Microsoft/Teams` for any error messages that could provide insight.\n\n5. **Network Access:** Verify that you have network access to Microsoft services.\n\n6. **Clear Teams Cache:** Try clearing the Teams cache by deleting the cache folders, then reinstalling the app.\n\n7. **System Requirements:** Make sure your system meets the requirements to run Microsoft Teams.\n\n8. **Check Firewall/Proxy:** Ensure that your enterprise firewall or proxy is not blocking the necessary domains for Microsoft Teams.\n\nIf the issue persists after trying these steps, please check the logs for any authentication failures or blocked endpoints. Including the log bundle will be helpful for further investigation.\n\nBest regards,\nTechnical Support Team"
+          }
+        },
+        {
+          "timestamp": "2025-10-19T19:33:08.868091",
+          "agent": "Escalation Agent",
+          "action": "no_escalation",
+          "details": {
+            "status": "in_progress",
+            "escalation_message": "If you need any further assistance, please use the 'Escalate' button to connect with our support team.",
+            "is_sensitive": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "TICKET-1760873646829-388",
+      "title": "Printer",
+      "description": "The printer in the HR department is offline \u2014 can you reconnect it?",
+      "category": "Technical",
+      "department": "Technical Support",
+      "status": "escalated",
+      "createdAt": "2023-10-19T19:34:20.163610",
+      "updatedAt": "2025-10-19T19:34:53.276075",
+      "aiClassification": "This ticket has been classified as Technical and assigned to Technical Support.",
+      "aiResponse": "Hello,\n\nThank you for bringing the issue with the printer in the HR department to our attention. It appears that the printer is currently offline. To assist you in troubleshooting this matter, please follow the steps outlined below:\n\n**Troubleshooting Steps:**\n\n1. **Check Network Admin Console**: Verify if the printer is listed as offline from multiple workstations.\n\n2. **Gather Printer Information**: Note the printer's model number and IP address.\n\n3. **Power and Connection Check**: Ensure that the printer is physically powered on and properly connected to the network.\n\n4. **Print Server Status**: Check the status of the print server and confirm that the printer driver is correctly installed.\n\n5. **Ping the Printer**: Use the command prompt to ping the printer's IP address to see if it is reachable.\n\n6. **Power-Cycle the Printer**: If issues persist, try turning the printer off and then back on.\n\n7. **Reinstall Printer Driver**: If necessary, remove and re-add the printer driver on the server.\n\n8. **Restart Print Spooler Service**: This can help refresh the printer connections.\n\n9. **Network Settings Check**: For network printers, ensure there are no restrictions by checking the VLAN and ACL settings.\n\nIf these steps do not resolve the issue and you suspect a hardware fault, please escalate the ticket by providing the printer's model, serial number, and any error lights displayed.\n\nShould you need further assistance, feel free to reach out. We are here to help!\n\nBest regards,\nTechnical Support Team",
+      "progress": "Escalated to senior agent",
+      "processing_time_ms": 13323,
+      "needs_escalation": false,
+      "meeting_recommendation": "",
+      "agent_interactions": [
+        {
+          "timestamp": "2025-10-19T19:34:20.166445",
+          "agent": "Classifier Agent",
+          "action": "classify",
+          "details": {
+            "category": "Technical",
+            "department": "Technical Support"
+          }
+        },
+        {
+          "timestamp": "2025-10-19T19:34:20.167850",
+          "agent": "Technical Support Agent",
+          "action": "process",
+          "details": {
+            "response": "Hello,\n\nThank you for bringing the issue with the printer in the HR department to our attention. It appears that the printer is currently offline. To assist you in troubleshooting this matter, please follow the steps outlined below:\n\n**Troubleshooting Steps:**\n\n1. **Check Network Admin Console**: Verify if the printer is listed as offline from multiple workstations.\n\n2. **Gather Printer Information**: Note the printer's model number and IP address.\n\n3. **Power and Connection Check**: Ensure that the printer is physically powered on and properly connected to the network.\n\n4. **Print Server Status**: Check the status of the print server and confirm that the printer driver is correctly installed.\n\n5. **Ping the Printer**: Use the command prompt to ping the printer's IP address to see if it is reachable.\n\n6. **Power-Cycle the Printer**: If issues persist, try turning the printer off and then back on.\n\n7. **Reinstall Printer Driver**: If necessary, remove and re-add the printer driver on the server.\n\n8. **Restart Print Spooler Service**: This can help refresh the printer connections.\n\n9. **Network Settings Check**: For network printers, ensure there are no restrictions by checking the VLAN and ACL settings.\n\nIf these steps do not resolve the issue and you suspect a hardware fault, please escalate the ticket by providing the printer's model, serial number, and any error lights displayed.\n\nShould you need further assistance, feel free to reach out. We are here to help!\n\nBest regards,\nTechnical Support Team",
+            "status": "in_progress",
+            "progress": "Initial troubleshooting steps provided"
+          }
+        },
+        {
+          "timestamp": "2025-10-19T19:34:20.169326",
+          "agent": "Drafting Agent",
+          "action": "format",
+          "details": {
+            "formatted_response": "Hello,\n\nThank you for bringing the issue with the printer in the HR department to our attention. It appears that the printer is currently offline. To assist you in troubleshooting this matter, please follow the steps outlined below:\n\n**Troubleshooting Steps:**\n\n1. **Check Network Admin Console**: Verify if the printer is listed as offline from multiple workstations.\n\n2. **Gather Printer Information**: Note the printer's model number and IP address.\n\n3. **Power and Connection Check**: Ensure that the printer is physically powered on and properly connected to the network.\n\n4. **Print Server Status**: Check the status of the print server and confirm that the printer driver is correctly installed.\n\n5. **Ping the Printer**: Use the command prompt to ping the printer's IP address to see if it is reachable.\n\n6. **Power-Cycle the Printer**: If issues persist, try turning the printer off and then back on.\n\n7. **Reinstall Printer Driver**: If necessary, remove and re-add the printer driver on the server.\n\n8. **Restart Print Spooler Service**: This can help refresh the printer connections.\n\n9. **Network Settings Check**: For network printers, ensure there are no restrictions by checking the VLAN and ACL settings.\n\nIf these steps do not resolve the issue and you suspect a hardware fault, please escalate the ticket by providing the printer's model, serial number, and any error lights displayed.\n\nShould you need further assistance, feel free to reach out. We are here to help!\n\nBest regards,\nTechnical Support Team"
+          }
+        },
+        {
+          "timestamp": "2025-10-19T19:34:20.170768",
+          "agent": "Escalation Agent",
+          "action": "no_escalation",
+          "details": {
+            "status": "in_progress",
+            "escalation_message": "If you need any further assistance, please use the 'Escalate' button to connect with our support team.",
+            "is_sensitive": false
+          }
+        },
+        {
+          "timestamp": "2025-10-19T19:34:53.276065",
+          "agent": "Escalation Agent",
+          "action": "escalate",
+          "details": {
+            "reason": "User requested escalation",
+            "priority": "medium",
+            "triggered_by": "user"
+          }
+        }
+      ]
+    }
+  ]
+}
